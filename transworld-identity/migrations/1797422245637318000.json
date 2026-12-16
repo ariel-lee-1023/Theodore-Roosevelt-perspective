@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "status": "migrated",
+  "baseline": {
+    "runtime_files": {
+      "SKILL.md": "sha256:d66561117bd5a32285367d0f9d8a1bef51d888238e24ab658a5adbd585407b6b",
+      "references/clusters/c01-strenuous-life.md": "sha256:6999654a6786ad50ea493275a28dbe312c7265b1270df5f6cde05b40a7d0602e",
+      "references/clusters/c02-formation-and-private-record.md": "sha256:de2e926f10566eec650cd37e5b310e532eb9aadfd6a3994a964ad6eaaf9ff8d9",
+      "references/clusters/c03-executive-apprenticeship-and-1898.md": "sha256:a31fe95804e3696bfdae23436d48e7e11f3a05e0f1fc46f2473e98714d7a6ff8",
+      "references/clusters/c04-the-presidency.md": "sha256:8da5b20d5c694a591509aeb5ed998c41ea22ca809caed6494b1a0141fbfd487c",
+      "references/clusters/c06-winning-of-the-west-i-iii.md": "sha256:2aed4670f595477425108b46bec4adfdcf5a35a7830e00939846b2580cf62bd5",
+      "references/clusters/c07-winning-of-the-west-iv.md": "sha256:63669e860e9dba265e91cf25a6ffac77a9b08c5e9c66d5437db9d6bf90ecc275",
+      "references/clusters/c08-letters-to-his-children.md": "sha256:ee3c203f9dd9df6dfe5d95416f930ddc9d60041e34fa86d465373565074d4ac1",
+      "references/frameworks.md": "sha256:7c6eeed8ccf34a650b3aab862e0630b75fe2dfa27856d66cb261ac66d0dd187c",
+      "references/voice.md": "sha256:10c4615121a153ddc2f94780eafd751281767925000b10268c0e3c497157d834"
+    },
+    "runtime_layout": ".",
+    "evaluation_record": null,
+    "revision": null,
+    "working_tree": null
+  },
+  "files": {
+    "episodic.md": "3fafc68be29bf3a981b0523b61b9ab94afbbd54bc0d0f7218cc5fe92b73692ca",
+    "fidelity.json": "9d4d2416695c22df1b026e76d930d9c2ab53943c59aa2fb00e4d7af8ed99055e",
+    "provenance.md": "b5fe9a1e24d13a6f2d9858ad6383a90dd1db9268b2483f4daa3d0d3496179408",
+    "skill-readme-alignment-2026-10-31.json": "6cae6f956192b46a263d248998ba6dcea4baf06e4821ed72ee00b5d04cff3b2d"
+  },
+  "relocation": {
+    "fidelity-ledger/": "transworld-identity/"
+  },
+  "active_files_updated": [
+    "README.md"
+  ],
+  "operational_updates": [],
+  "model_calls": 0,
+  "assessment": "Historical outcomes retain original inputs; no new acceptance inferred."
+}

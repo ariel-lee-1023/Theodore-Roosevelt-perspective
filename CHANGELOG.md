@@ -1,5 +1,12 @@
 # Changelog
 
+## Essays, book reviews and art criticism (2026-12-16)
+
+- Add the 1913 essays, 1908 outdoor collection and 1903 ranch volume in three work modules.
+- Revise the first-person core, the range of expressive choices and the conditions for criticism, observation and historical narrative.
+- Separate several conflated public episodes. Restore discovery under the declared name and preserve the earlier assessment records in the current layout.
+- Record the source review, actual allocation and a bounded three-case comparison in [the current record](transworld-identity/validation.json).
+
 ## Activation entry (2026-09-17)
 
 - Require full reading of the core, voice and frameworks before the first substantive

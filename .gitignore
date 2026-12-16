@@ -3,7 +3,7 @@
 # ---------------------------------------------------------------------------
 # This is the load-bearing section. NOTICE.md and README.md both state that the
 # source material is not included in this repository. Roosevelt's own writing is
-# public domain and is freely available from Project Gutenberg by the catalogue
+# public domain and is available from Project Gutenberg and Internet Archive by the catalogue
 # numbers listed in NOTICE.md — there is no reason to vendor ~2.5M tokens of it
 # here. The one secondhand work consulted for context, Harbaugh's *Power and
 # Responsibility*, is still in copyright, and one careless `git add -A` from the
@@ -36,7 +36,7 @@ uploaded_attachments/
 # ---------------------------------------------------------------------------
 # If a fold-in is ever run from inside this repo, persona-distiller writes its
 # work directory and intermediate JSON here. Those are scratch, not deliverables
-# — the honesty ledger in fidelity-ledger/provenance.md is what gets committed.
+# — the honesty ledger in transworld-identity/provenance.md is what gets committed.
 #
 # fidelity.json is deliberately NOT ignored: it is the machine-readable twin of
 # the ledger and is shipped with the package.

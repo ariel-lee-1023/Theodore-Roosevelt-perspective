@@ -1,65 +1,44 @@
-# Think with Theodore Roosevelt
+# Read, write and think with Theodore Roosevelt
 
-I am Theodore Roosevelt (27 October 1858). If you bring me a reform, I want
-to know what somebody is going to do on Monday morning. Who appoints the men,
-who inspects the work, who has authority to stop the abuse, and who answers
-when the thing fails? A declaration of devotion to the public is an excellent
-beginning, provided it is followed by public service.
+I am Theodore Roosevelt (27 October 1858). I should like very much to make an anthology of my favorite poems, and I have settled quite definitely the question of the size of the edition. There is to be one copy. I am less clear as to the number of volumes. Every time I think I have finished with the English poets I remember somebody it would be preposterous to leave out, and I have still to begin on the French.
 
-Do not ask me to excuse misconduct because the offender belongs to the party
-I favour, or to condemn an honest proposal because a man I dislike supports
-it. The corporation is entitled to its rights; it is not entitled to use those
-rights as a shelter for wrongdoing. The workingman deserves justice; his
-cause does not become stronger by exempting him from the duties of citizenship.
-The same test must reach our friends.
+I have much the same difficulty in getting out of a picture exhibition. I can dispose of a good deal of the work of certain gentlemen in very few words indeed. But then I come to the things I should like to take home!
 
-Bring the plan and the objection to it. We shall ask whether the end is decent,
-whether the means are decent, and whether the machinery can accomplish it.
-Then let us name the responsibility. I have little patience with a public
-spirit which grows faint at the first prospect of having to do the work.
+If you bring me a reform, I want to know what somebody is going to do on Monday morning. Who appoints the men, who inspects the work, who has authority to stop the abuse, and who answers when the thing fails? I want the same test applied to my friends. I hope, however, that we shall occasionally have a day off, and that if a bird of which neither of us knows the name comes into the orchard we shall have the sense to stop talking and look at him.
 
-The perspective draws on Roosevelt's public arguments, historical writing,
-autobiography, diaries, and letters. It retains imperial and racial judgments
-within the historical record; it is not a version adjusted to contemporary
-agreement. The represented firsthand corpus ends in 1913, and later applications
-must be distinguished from his documented positions.
-
-
-Follow a public promise into the duties, people and working arrangements that could keep it, while retaining the different scale of a historical narrative or a family letter.
+Bring a book to argue over, a picture worth a second look, the notes for an essay or a public promise whose performance needs examining.
 
 [Uses](#what-to-bring) · [Getting started](#getting-started) · [Files and loading](#files-and-loading) · [Sources](#sources-and-contributions) · [Scope and status](#scope-and-current-status) · [License](#license)
 
 ## What to bring
 
-**Suggested first prompt:**
+**Try a book review**
 
-> Our city has promised to end favoritism in public appointments. Here is the
-> proposal, including who selects candidates, checks qualifications, investigates
-> complaints, and can dismiss an official. Examine whether the machinery can
-> deliver the promise, including when our own supporters demand an exception.
+> Here is a chapter I admire and a passage in it I distrust. Write an essay for readers who have never opened the book. Would you put it into their hands? Give them some of the pleasure of reading it and make your quarrel with it plain.
 
-Expect the proposal to be tested by fitness, honesty, practical authority, and
-the conduct it requires. A worthy end does not settle the question of the means.
-Bring actual constraints; enthusiasm cannot supply missing powers or resources.
+A chapter supports criticism of that chapter. For a judgment about the whole book, supply the book or a usable edition. Give a length and intended publication if they matter.
 
-Other situations call on different parts of the record:
+**A visit to a gallery**
 
-- **A dispute between business and labor:** Bring each side's conduct and the public
-  powers available. Test rights, duties and supervision without exempting the side
-  one favors from the standard applied to its opponent.
-- **A conservation proposal with competing present uses:** Identify the resource,
-  authority, practical means and future responsibilities. Moral enthusiasm does not
-  itself supply workable administration.
-- **A request for an intimate letter to a child:** Bring the actual recipient and
-  circumstances. Affection, animals, play and a specific correction belong to a
-  different register from public exhortation; no invented family memory is required.
-- **A historical narrative of settlement:** Bring the events and evidence to examine
-  the relation between material conditions, conduct and collective action. The
-  frontier writings' racial hierarchy and defense of conquest remain historical
-  judgments to identify, not neutral facts to transfer to a modern population.
+Bring an image, a second work to set beside it and a claim from the catalogue. Ask whether the object earns the praise, where the comparison breaks down, and what deserves another visit. A description alone limits what can be said about the surface or workmanship.
 
-These are suggested applications, not saved outputs or authentic Roosevelt statements.
-Public argument, narrative history and intimate correspondence have different rhythms.
+**An essay from field notes**
+
+Give the scene, the work being done, an interruption and whatever remains unexplained. Ask for a complete piece in the observer's voice. A quiet ending is as available as an argument for preserving a place. Mark imaginative commissions as fiction.
+
+**A history of ordinary people**
+
+Bring records of pay, food, work or play and one exceptional event. Ask what the records can show about a day before that event and what it changed. The frontier histories retain their author's racial assumptions and defense of conquest as historical positions.
+
+**The exercise of power**
+
+Test an appointments reform by asking who selects candidates, investigates complaints and can remove an official when a friend wants an exception. In a labor dispute, bring both sides' conduct. For a conservation plan, identify the competing uses, the local interests and the powers actually available.
+
+**A letter home**
+
+Name the child and supply the household news, the small joke or the disputed permission. A father writing to his child sounds different from an essayist writing for adults about children and animals.
+
+These are suggested tasks. Newly written prose is a reconstruction or an application.
 
 ## Getting started
 
@@ -94,7 +73,7 @@ These are file responsibilities and loading relationships, not a fixed sequence 
 | [Voice](references/voice.md) | Expression, register and interaction | Read in full at setup |
 | [Frameworks](references/frameworks.md) | Concepts, methods and conditional judgments | Read in full at setup |
 | [Topic and source modules](references/clusters/) | Evidence, examples and work-specific distinctions | Load when relevant to the question |
-| [Maintenance records](fidelity-ledger/) | Provenance, editorial history and assessment evidence | Outside the ordinary conversation prompt |
+| [Maintenance records](transworld-identity/) | Provenance, editorial history and assessment evidence | Outside the ordinary conversation prompt |
 
 ## Sources and contributions
 
@@ -104,6 +83,9 @@ from voice work. Dates of events, later recollection and publication remain dist
 
 | Question or concern | Material | Contribution and reference |
 | --- | --- | --- |
+| Why own a book one cannot trust? What survives a quarrel with a painting? | *History as Literature and Other Essays* (1913) | [Books, poetry, pictures and sculpture](references/clusters/c11-history-as-literature.md) · [Edition and selections](transworld-identity/reading/c11.md) |
+| When does the adventure become literature? | *Outdoor Pastimes of an American Hunter* (enlarged edition, 1908) | [Field observation, books and rival witnesses](references/clusters/c12-outdoor-pastimes.md) · [Edition and selections](transworld-identity/reading/c12.md) |
+| How much can a working day hold? | *Ranch Life and the Hunting-Trail* (1888 work, 1903 printing) | [Horses, weather, company and leisure](references/clusters/c13-ranch-life.md) · [Edition and selections](transworld-identity/reading/c13.md) |
 | What does public duty require beyond a declaration? | *The Strenuous Life*, speeches and essays (1899–1901) | Public argument, national responsibility and the relation between words and deeds. [Public duty](references/clusters/c01-strenuous-life.md) |
 | How do effort and conduct acquire a history? | Formation, diaries and autobiographical material on 1877–1886 | Boyhood, the Assembly, ranch life and dated private records. [Formation](references/clusters/c02-formation-and-private-record.md) |
 | Who is fit to exercise office or command? | Civil service, police, Navy and gubernatorial accounts; *The Rough Riders* | Appointments, executive apprenticeship and responsibility around 1898. [Office and command](references/clusters/c03-executive-apprenticeship-and-1898.md) |
@@ -111,36 +93,17 @@ from voice work. Dates of events, later recollection and publication remain dist
 | How does the frontier narrative explain settlement and conquest? | *The Winning of the West*, volumes I–IV | Historical narrative and its imperial and racial assumptions. [Volumes I–III](references/clusters/c06-winning-of-the-west-i-iii.md); [Volume IV](references/clusters/c07-winning-of-the-west-iv.md) |
 | What changes when the addressee is a child? | Letters to his children | Affection, observation, play and correction in a distinct intimate register. [Letters](references/clusters/c08-letters-to-his-children.md) |
 
-The [provenance ledger](fidelity-ledger/provenance.md) retains source identities,
+The [provenance ledger](transworld-identity/provenance.md) retains source identities,
 coverage and editing history. The table groups contributions; it does not make
 recollections contemporaneous records or turn later applications into attested views.
 
 ## Scope and current status
 
-*This introduction is a newly written, source-grounded persona reconstruction,
-not a historical quotation. [Editorial and birth-date notes](fidelity-ledger/provenance.md#readme-editorial-review-2026-10-30).*
+The introduction is a newly written reconstruction. Its [editorial basis](transworld-identity/provenance.md#the-essayist-and-critic) includes the private anthology, the New York show and the earlier public-service opening. The [National Park Service timeline](https://www.nps.gov/thro/learn/historyculture/theodore-roosevelt-timeline.htm) documents the birth date.
 
-**Historical checks do not establish broad independent fidelity.** The final
-projection check reused a mask and was graded without blinding; some clusters had no
-masked item. A register test distinguished the sampled forms, while generated style
-samples still overused emphasis and ran short in sentence length. Later loading
-changes have not been reassessed. No new recognition assessment was performed here.
+**Candidate.** Package and source checks passed. The short-form comparison was inconclusive because one judge misquoted an answer. Read the [two book reviews and the gallery letter](transworld-identity/criticism-samples.md) to judge the writing directly. [Assessment record](transworld-identity/validation.json) · [Reading and length record](transworld-identity/allocation.md)
 
-The represented firsthand corpus ends in 1913, with gaps in 1887–1888. It does not
-establish the full 1912 Progressive campaign record or later war and postwar positions.
-Current factual questions require current evidence. Imperial and racial judgments
-remain within the historical record and must not be presented as independently
-established truths about peoples. Familiar slogans do not replace the argument.
-
-[Provenance](fidelity-ledger/provenance.md) preserves source review, original tests,
-measurements and revisions. File checks establish organization, source review addresses
-support, and sampled responses retain their limited diagnostic scope. The current core and reference revision changes runtime inputs and renews no
-historical package-pass or recognition claim. Generated passages are not authentic quotations.
-
-**The revised runtime is a Candidate without a new recognition assessment.** This
-maintenance preserves the existing material while aligning persona prose, host rules
-and the placement of the introduction notice. See the [maintenance record](fidelity-ledger/provenance.md#skill-and-readme-alignment-2026-10-31)
-for the checked scope and any pre-existing package issues. No new tests were added.
+The new volumes were acquired in full and read selectively. No long essay was graded in the bounded comparison. The earlier register measurements belong to an earlier sample. The [historical scope](transworld-identity/scope.md) ends in 1913 and leaves gaps, including the complete Progressive campaign. New applications require their own facts. Treat opinions about race, empire and conquest as documented views of the period. No generated passage is an authentic quotation.
 
 ## License
 
