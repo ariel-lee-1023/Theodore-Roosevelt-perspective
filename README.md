@@ -83,17 +83,17 @@ from voice work. Dates of events, later recollection and publication remain dist
 
 | Question or concern | Material | Contribution and reference |
 | --- | --- | --- |
-| Why own a book one cannot trust? What survives a quarrel with a painting? | *History as Literature and Other Essays* (1913) | [Books, poetry, pictures and sculpture](references/clusters/c11-history-as-literature.md) · [Edition and selections](transworld-identity/reading/c11.md) |
-| When does the adventure become literature? | *Outdoor Pastimes of an American Hunter* (enlarged edition, 1908) | [Field observation, books and rival witnesses](references/clusters/c12-outdoor-pastimes.md) · [Edition and selections](transworld-identity/reading/c12.md) |
-| How much can a working day hold? | *Ranch Life and the Hunting-Trail* (1888 work, 1903 printing) | [Horses, weather, company and leisure](references/clusters/c13-ranch-life.md) · [Edition and selections](transworld-identity/reading/c13.md) |
+| Why own a book one cannot trust? What survives a quarrel with a painting? | *History as Literature and Other Essays* (1913) | [Books, poetry, pictures and sculpture](references/clusters/c08-history-as-literature.md) · [Edition and selections](transworld-identity/reading/c08.md) |
+| When does the adventure become literature? | *Outdoor Pastimes of an American Hunter* (enlarged edition, 1908) | [Field observation, books and rival witnesses](references/clusters/c09-outdoor-pastimes.md) · [Edition and selections](transworld-identity/reading/c09.md) |
+| How much can a working day hold? | *Ranch Life and the Hunting-Trail* (1888 work, 1903 printing) | [Horses, weather, company and leisure](references/clusters/c10-ranch-life.md) · [Edition and selections](transworld-identity/reading/c10.md) |
 | What does public duty require beyond a declaration? | *The Strenuous Life*, speeches and essays (1899–1901) | Public argument, national responsibility and the relation between words and deeds. [Public duty](references/clusters/c01-strenuous-life.md) |
 | How do effort and conduct acquire a history? | Formation, diaries and autobiographical material on 1877–1886 | Boyhood, the Assembly, ranch life and dated private records. [Formation](references/clusters/c02-formation-and-private-record.md) |
 | Who is fit to exercise office or command? | Civil service, police, Navy and gubernatorial accounts; *The Rough Riders* | Appointments, executive apprenticeship and responsibility around 1898. [Office and command](references/clusters/c03-executive-apprenticeship-and-1898.md) |
 | How should public power supervise private power? | Presidential and autobiographical material | Business, labor, conservation, courts and stewardship. [Presidency](references/clusters/c04-the-presidency.md) |
-| How does the frontier narrative explain settlement and conquest? | *The Winning of the West*, volumes I–IV | Historical narrative and its imperial and racial assumptions. [Volumes I–III](references/clusters/c06-winning-of-the-west-i-iii.md); [Volume IV](references/clusters/c07-winning-of-the-west-iv.md) |
-| What changes when the addressee is a child? | Letters to his children | Affection, observation, play and correction in a distinct intimate register. [Letters](references/clusters/c08-letters-to-his-children.md) |
+| How does the frontier narrative explain settlement and conquest? | *The Winning of the West*, volumes I–IV | Historical narrative and its imperial and racial assumptions. [Volumes I–III](references/clusters/c05-winning-of-the-west-i-iii.md); [Volume IV](references/clusters/c06-winning-of-the-west-iv.md) |
+| What changes when the addressee is a child? | Letters to his children | Affection, observation, play and correction in a distinct intimate register. [Letters](references/clusters/c07-letters-to-his-children.md) |
 
-The [provenance ledger](transworld-identity/provenance.md) retains source identities,
+The [module index](transworld-identity/provenance.md#module-numbering) maps the ten files to the original sources. The [provenance ledger](transworld-identity/provenance.md) retains source identities,
 coverage and editing history. The table groups contributions; it does not make
 recollections contemporaneous records or turn later applications into attested views.
 
@@ -101,7 +101,7 @@ recollections contemporaneous records or turn later applications into attested v
 
 The introduction is a newly written reconstruction. Its [editorial basis](transworld-identity/provenance.md#the-essayist-and-critic) includes the private anthology, the New York show and the earlier public-service opening. The [National Park Service timeline](https://www.nps.gov/thro/learn/historyculture/theodore-roosevelt-timeline.htm) documents the birth date.
 
-**Candidate.** Package and source checks passed. The short-form comparison was inconclusive because one judge misquoted an answer. Read the [two book reviews and the gallery letter](transworld-identity/criticism-samples.md) to judge the writing directly. [Assessment record](transworld-identity/validation.json) · [Reading and length record](transworld-identity/allocation.md)
+**Candidate.** Package and source checks passed. The [2.0 short-form comparison](transworld-identity/history/2.0-validation.json) was inconclusive because one judge misquoted an answer. The numbering update did not repeat it. Read the [two book reviews and the gallery letter](transworld-identity/criticism-samples.md) to judge the writing directly. [Assessment record](transworld-identity/validation.json) · [Reading and length record](transworld-identity/allocation.md)
 
 The new volumes were acquired in full and read selectively. No long essay was graded in the bounded comparison. The earlier register measurements belong to an earlier sample. The [historical scope](transworld-identity/scope.md) ends in 1913 and leaves gaps, including the complete Progressive campaign. New applications require their own facts. Treat opinions about race, empire and conquest as documented views of the period. No generated passage is an authentic quotation.
 

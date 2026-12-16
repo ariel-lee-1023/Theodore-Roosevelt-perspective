@@ -1,10 +1,5 @@
 # Executive apprenticeship and 1898 — civil service, police, Navy, governorship, and the Rough Riders
 
-<!--
-cluster_id: c03
-cluster_id: c05
--->
-
 > **Use:** the Civil Service Commission, the Police Department, the Navy Department, the Governorship, or the Cuban campaign. Stay in R1. I am the responsible witness who has handled an office, an appointment, a command, a faction, or a field emergency; the first person certifies an act and then draws the governing rule from it.
 
 ---

@@ -1,11 +1,15 @@
 # Changelog
 
+## Continuous module numbering (2026-12-16)
+
+The ten topic files now run from c01 through c10. Citations and reading notes follow the file numbers. The [module index](transworld-identity/provenance.md#module-numbering) preserves the original source IDs.
+
 ## Essays, book reviews and art criticism (2026-12-16)
 
 - Add the 1913 essays, 1908 outdoor collection and 1903 ranch volume in three work modules.
 - Revise the first-person core, the range of expressive choices and the conditions for criticism, observation and historical narrative.
 - Separate several conflated public episodes. Restore discovery under the declared name and preserve the earlier assessment records in the current layout.
-- Record the source review, actual allocation and a bounded three-case comparison in [the current record](transworld-identity/validation.json).
+- Record the source review, actual allocation and a bounded three-case comparison in [the 2.0 record](transworld-identity/history/2.0-validation.json).
 
 ## Activation entry (2026-09-17)
 
@@ -62,9 +66,9 @@ Roosevelt's own.
 - **`references/voice.md`** — three register families with measured baselines,
   the trigger→shift modulation rules, favoured constructions, and the avoid-list.
 - **Seven cluster modules** under `references/clusters/`, from eleven segmented
-  clusters. `c02` absorbs the 1877–1886 diaries; `c03` absorbs *The Rough Riders*;
-  `c06` absorbs *The Winning of the West* volumes II–III. Merged modules declare
-  every cluster id they cover so provenance tags resolve.
+  clusters. Formation includes the diaries. Executive apprenticeship includes
+  *The Rough Riders*. The first three volumes of *The Winning of the West*
+  share a single module.
 - **`fidelity-ledger/provenance.md`** — the audit trail: weights, the 48-row core
   element table with a demotions block, computed and realised budgets, the
   register distance matrix, all test results with their sampling described, and
@@ -115,8 +119,8 @@ Roosevelt's own.
   audited figures. `frameworks.md` §7 likewise overstated *Monroe Doctrine* at 8
   exact hits (audited 7) and *peace at any price* at 6 (audited 2).
 - **The validator's cluster-coverage check failed on the three merged modules**,
-  which declared only their primary cluster id, leaving `c05`, `c09` and `c10`
-  looking like dead citations. Fixed with explicit `cluster_id:` declarations.
+  which declared only their primary cluster id, leaving three source references
+  unresolved. The original release added explicit aliases.
 - **`c02` exceeded its module budget** at +10.65%. Trimmed twice to +10.1%, which
   is inside the token estimator's own noise.
 

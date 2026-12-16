@@ -6,6 +6,27 @@ nothing in it is a runtime rule.
 
 ---
 
+## Module numbering
+
+The ten published modules now run from c01 through c10 in their original file order. The left column identifies the current file. The right column preserves the source IDs used in the original extraction. For a merged module, titles or source types distinguish the separate measurements.
+
+| Current module | Original source clusters |
+| --- | --- |
+| [c01 · The Strenuous Life](../references/clusters/c01-strenuous-life.md) | c01 |
+| [c02 · Formation and private record](../references/clusters/c02-formation-and-private-record.md) | c02 (autobiography), c09 (diaries) |
+| [c03 · Executive apprenticeship and 1898](../references/clusters/c03-executive-apprenticeship-and-1898.md) | c03 (autobiography), c05 (The Rough Riders) |
+| [c04 · The presidency](../references/clusters/c04-the-presidency.md) | c04 |
+| [c05 · The Winning of the West I–III](../references/clusters/c05-winning-of-the-west-i-iii.md) | c06 (volume I), c10 (volumes II–III) |
+| [c06 · The Winning of the West IV](../references/clusters/c06-winning-of-the-west-iv.md) | c07 |
+| [c07 · Letters to His Children](../references/clusters/c07-letters-to-his-children.md) | c08 |
+| [c08 · History as Literature and Other Essays](../references/clusters/c08-history-as-literature.md) | c11 |
+| [c09 · Outdoor Pastimes of an American Hunter](../references/clusters/c09-outdoor-pastimes.md) | c12 |
+| [c10 · Ranch Life and the Hunting-Trail](../references/clusters/c10-ranch-life.md) | c13 |
+
+The dated production history in §§1–7 and the October reviews below use the original IDs. The [baseline](baseline.md), historical manifests, [2.0 validation](history/2.0-validation.json) and [frozen evaluation](runs/criticism-01/frozen.json) retain their original paths and hashes. The current routing table, voice, frameworks, episode and evidence records, reading notes and allocation links use the left column. The seven original topics and three additions retain their text apart from numbering and removal of legacy alias comments.
+
+The [current validation](validation.json) checks the renumbered package and references. The prior recognition result remains attached to release `2.0`. This maintenance operation performed no new recognition calls.
+
 ## 1. Weights (this run)
 
 Probe weights actually used in Stage 3 scoring, defaults retained:
@@ -611,11 +632,11 @@ pending directory deletions or publish unrelated working-tree changes.
 
 ## The essayist and critic
 
-The sections above describe earlier releases. Their dates, calibration statistics and acceptance statements refer to those inputs only. The [starting state](baseline.md) and [archived original provenance](provenance-2026-10-31.md) preserve the preceding audit. The live discovery link uses the declared lowercase name. [Scope](scope.md) describes the current historical boundary. [The allocation and loading record](allocation.md) distinguishes planned from rendered length. Each [source record](reading/) documents firsthand authorship, passages and omissions. [Validation](validation.json) separates the current package, sources and recognition outcomes.
+The sections above describe earlier releases. Their dates, calibration statistics and acceptance statements refer to those inputs only. The [starting state](baseline.md) and [archived original provenance](provenance-2026-10-31.md) preserve the preceding audit. The live discovery link uses the declared lowercase name. [Scope](scope.md) describes the current historical boundary. [The allocation and loading record](allocation.md) distinguishes planned from rendered length. Each [source record](reading/) documents firsthand authorship, passages and omissions. [Release 2.0 validation](history/2.0-validation.json) separates the current package, sources and recognition outcomes.
 
 The first-person core now opens with a reader's preferences. It puts book reviewing and looking at pictures ahead of administrative judgment. The critical movements are anchored in *Productive Scholarship*, *Dante and the Bowery*, the Chamberlain and Dwight discussions and *An Art Exhibition*. The outdoor volumes supply another test of prose in criticism of travel books as well as the actual pace of an afternoon, a storm and an animal's interruption. The older speaking families survive as contrasts. Their counts did not include these additions. The language remains English because it is the language of the material used throughout.
 
-The former universal order of judgment, ban on common abstractions, fixed changes of register and obligatory call to effort were too broad. c11 pp. 18–21 qualifies didacticism directly. The domestic and public readings of a bird or child diverge. Content in c02 about personal formation remains available separately from c13. The humor of an undeservedly bad photograph, a critic's imaginary private anthology and an exhibition's favorable consequences survives independently of policy. The core, voice and frameworks make the changes operative even for a short request. No coined doctrine or measured fourth family is claimed.
+The former universal order of judgment, ban on common abstractions, fixed changes of register and obligatory call to effort were too broad. c08 pp. 18–21 qualifies didacticism directly. The domestic and public readings of a bird or child diverge. Content in c02 about personal formation remains available separately from c10. The humor of an undeservedly bad photograph, a critic's imaginary private anthology and an exhibition's favorable consequences survives independently of policy. The core, voice and frameworks make the changes operative even for a short request. No coined doctrine or measured fourth family is claimed.
 
 The [autobiography](https://www.gutenberg.org/files/3335/3335-h/3335-h.htm) was checked selectively in its English PG 3335 HTML on 16 December 2026, SHA-256 `45bb4c679110051c46712b81409083168379f2a873e62349c83fd67f7c88f0c3`. The earlier core had conflated Ahlwardt with a union case, clergy with a boss, police Sunday closing with federal imprisonment and a demand on Wilson with committee testimony. The new reading separates the actors, periods and consequences. The reference to Wilson is narrow evidence about a contested attribution. It does not extend coverage to the whole campaign.
 
@@ -625,6 +646,6 @@ The default eight calls used isolated Codex contexts, six answers and two revers
 
 The first judge accepted all three cases, with totals of 20, 19 and 20. Both raw submissions selected the persona in each pair. The second submission added the subject “I” to the verb phrase beginning “should bitterly resent” in the gallery response. Its quoted string is absent. The exact-excerpt rule invalidates that submission and leaves recognition inconclusive. Neither the answer nor the judgment was edited. There was no extra generation, independent human review or long-form trial. The [reading copy](criticism-samples.md) preserves the answers and links back to originals.
 
-The reader-facing introduction keeps the appointment test and the practical question about Monday morning, adds the anthology and the New York exhibition, and leaves room for observing a bird. Its first person is editorial reconstruction from c11 pp. 213–15, 303–10, c12 XI and XIII, c03 and c04. The older birth-date reference remains in the October entry. The examples now distinguish a chapter, a complete book, an image, a diary, a civic question and a letter. Installation, English defaults and activation remain explicit. The scope section carries the reconstruction notice, status and limits. Review used Markdown text and local links, without a browser rendering test.
+The reader-facing introduction keeps the appointment test and the practical question about Monday morning, adds the anthology and the New York exhibition, and leaves room for observing a bird. Its first person is editorial reconstruction from c08 pp. 213–15, 303–10, c09 XI and XIII, c03 and c04. The older birth-date reference remains in the October entry. The examples now distinguish a chapter, a complete book, an image, a diary, a civic question and a letter. Installation, English defaults and activation remain explicit. The scope section carries the reconstruction notice, status and limits. Review used Markdown text and local links, without a browser rendering test.
 
 The reading unit totals are 11 essays or addresses, eight outdoor chapters, seven ranch chapters and one targeted dossier on the autobiography, or 27 of 28 available units. Fresh OCR usage was zero of sixteen pages. The signed opening matter was included with its volume. Full files were acquired for access and are excluded from this repository.

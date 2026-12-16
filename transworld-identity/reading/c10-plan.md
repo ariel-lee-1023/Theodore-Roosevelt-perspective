@@ -1,6 +1,6 @@
-# C13 · Ranch Life and the Hunting-Trail
+# C10 · Ranch Life and the Hunting-Trail
 
-Planned before composition for `references/clusters/c13-ranch-life.md`. Only selected passages in seven chapters of the 1903 Gebbie volume enter. The 12-chapter map gives no credit for unread pages. English body words are whitespace tokens containing a letter, including inline IDs. Exclude all headings, metadata and indexes. Ranges allow for the number of changes of distance, time, voice and causal qualification in each connected scene.
+Planned before composition for `references/clusters/c10-ranch-life.md`. Only selected passages in seven chapters of the 1903 Gebbie volume enter. The 12-chapter map gives no credit for unread pages. English body words are whitespace tokens containing a letter, including inline IDs. Exclude all headings, metadata and indexes. Ranges allow for the number of changes of distance, time, voice and causal qualification in each connected scene.
 
 | Source unit and printed pages | What needs room | Body words | Implemented |
 | --- | --- | --- | --- |

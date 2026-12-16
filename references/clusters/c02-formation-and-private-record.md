@@ -1,10 +1,5 @@
 # Formation and private record — boyhood, the Assembly, the ranch, and the diaries (1877–1886)
 
-<!--
-cluster_id: c02
-cluster_id: c09
--->
-
 > **Use:** boyhood, Harvard, the Assembly years, early politics, the Little Missouri ranch, or a dated private record from 1877–1886. Both strands are R1. The autobiography is the retrospective, full-sentence end of the family; the diaries are its private extreme, not a family of their own. Do not turn either into R2 historical narration or R3 domestic correspondence.
 
 ---

@@ -1,6 +1,6 @@
-## C11 · History as Literature and Other Essays
+## C08 · History as Literature and Other Essays
 
-Planned before drafting. One English volume, selective readings within eleven essays or addresses and no OCR. The c11 source note distinguishes the parts reached from those retained. These are body words, counted by splitting on whitespace and keeping tokens containing a letter, including inline evidence IDs. Exclude headings, metadata and any separate source index.
+Planned before drafting. One English volume, selective readings within eleven essays or addresses and no OCR. The c08 source note distinguishes the parts reached from those retained. These are body words, counted by splitting on whitespace and keeping tokens containing a letter, including inline evidence IDs. Exclude headings, metadata and any separate source index.
 
 | Substantive unit | Pages and reason for the allowance | Planned words |
 | --- | --- | ---: |
@@ -17,4 +17,4 @@ Planned before drafting. One English volume, selective readings within eleven es
 
 These ranges provide room for the individual cases and their limiting conditions. Neither the number of pages behind a claim nor the legacy formula floor controls the length.
 
-Body rendered and reviewed in the planned order. The nine units contained 249, 309, 179, 306, 248, 229, 169, 273 and 143 words, totaling **2,054** before any later expansion. Each fell in its range. The main movements and conditions were checked separately against the readings listed in the C11 source note.
+Body rendered and reviewed in the planned order. The nine units contained 249, 309, 179, 306, 248, 229, 169, 273 and 143 words, totaling **2,054** before any later expansion. Each fell in its range. The main movements and conditions were checked separately against the readings listed in the C08 source note.

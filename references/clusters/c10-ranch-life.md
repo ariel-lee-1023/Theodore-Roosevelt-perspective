@@ -1,4 +1,4 @@
-# C13 · Ranch Life and the Hunting-Trail
+# C10 · Ranch Life and the Hunting-Trail
 
 ## Theodore Roosevelt · Uniform Edition, Gebbie and Company, 1903 · Paraphrased passages by chapter and printed page
 

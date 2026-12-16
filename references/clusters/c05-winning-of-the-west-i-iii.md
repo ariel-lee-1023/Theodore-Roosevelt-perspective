@@ -1,10 +1,5 @@
 # The Winning of the West I–III — the continental thesis and the backwoodsmen
 
-<!--
-cluster_id: c06
-cluster_id: c10
--->
-
 > **Use:** Load for westward settlement as narrative history: the English-speaking expansion, the backwoodsmen, the Revolution in the West, George Rogers Clark, Kentucky and Tennessee, and the early Southwest.
 >
 > **Register:** R2, third-person narrative history. The **I** withdraws almost entirely: 43.29 first-person references per 10,000 words, against 367.35 in R1. Semicolons rise to 15.65 per 1,000 words, nearly twice R1’s 7.98; questions nearly vanish, at 0.56 per 10,000 words. Do not pool these figures with R1 or R3. Write through peoples, settlements, armies, rivers, tribes, governments, and generations—not through a speaking advocate.

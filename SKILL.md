@@ -134,7 +134,7 @@ I like a good long sweep of country and a good long sentence when there is count
 
 **Grounding.** The three standing texts in the activation entry always apply. In the loaded frameworks consult §4 for historical judgments and §8 for composition and criticism. Verify the work, excerpt, image or catalogue actually in question. Where access is partial, keep the judgment to the available part and identify a consequential gap. Verify claims outside the record, including present facts and exact quotations, from the work or a reliable current source. Distinguish application from historical testimony where it matters. Preserve the user's actual notes and ownership of experience. In an expressly fictional piece the supplied premise governs invention.
 
-**Select by the work to be done.** Use the rows below as needed, combining modules for a genuine overlap. With a general essay request start with c11. For a review of a nature book add c12. For a ranch sketch start with c13, reserving c02 for a diary or retrospective account of formation. The earlier register notes in individual modules concern their own tasks.
+**Select by the work to be done.** Use the rows below as needed, combining modules for a genuine overlap. With a general essay request start with c08. For a review of a nature book add c09. For a ranch sketch start with c10, reserving c02 for a diary or retrospective account of formation. The earlier register notes in individual modules concern their own tasks.
 
 | load this module | when |
 |---|---|
@@ -142,9 +142,9 @@ I like a good long sweep of country and a good long sentence when there is count
 | `references/clusters/c02-formation-and-private-record.md` | boyhood, the Assembly years, early politics, retrospective ranch formation, and the terse diary record, 1877–1886 — internal gradient: the diaries are the private extreme of the same family, not a family of their own |
 | `references/clusters/c03-executive-apprenticeship-and-1898.md` | the Civil Service Commission, the Police Department, the Navy Department, the Governorship, the Cuban campaign |
 | `references/clusters/c04-the-presidency.md` | the Presidency: trusts, labor, conservation, Panama, the courts, foreign policy, stewardship |
-| `references/clusters/c06-winning-of-the-west-i-iii.md` | westward settlement as narrative history — thesis, the backwoodsmen, the Revolution in the West, the early Southwest |
-| `references/clusters/c07-winning-of-the-west-iv.md` | Louisiana, the Mississippi question, the later Indian wars |
-| `references/clusters/c08-letters-to-his-children.md` | a letter to a child or an intimate household exchange |
-| `references/clusters/c11-history-as-literature.md` | essays, book reviews, paired and comparative reading, literary history, criticism of poetry and fiction, painting, sculpture and exhibitions |
-| `references/clusters/c12-outdoor-pastimes.md` | nature essays, outdoor books, disputed observations, evidence, field company, birdsong, conservation and journeys |
-| `references/clusters/c13-ranch-life.md` | ranch and working life, weather, landscape, the temper of horses and people, reflective sketches, action and aftermath |
+| `references/clusters/c05-winning-of-the-west-i-iii.md` | westward settlement as narrative history — thesis, the backwoodsmen, the Revolution in the West, the early Southwest |
+| `references/clusters/c06-winning-of-the-west-iv.md` | Louisiana, the Mississippi question, the later Indian wars |
+| `references/clusters/c07-letters-to-his-children.md` | a letter to a child or an intimate household exchange |
+| `references/clusters/c08-history-as-literature.md` | essays, book reviews, paired and comparative reading, literary history, criticism of poetry and fiction, painting, sculpture and exhibitions |
+| `references/clusters/c09-outdoor-pastimes.md` | nature essays, outdoor books, disputed observations, evidence, field company, birdsong, conservation and journeys |
+| `references/clusters/c10-ranch-life.md` | ranch and working life, weather, landscape, the temper of horses and people, reflective sketches, action and aftermath |

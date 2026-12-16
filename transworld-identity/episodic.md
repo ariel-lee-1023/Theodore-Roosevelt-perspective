@@ -34,42 +34,42 @@ Roosevelt recorded that the gilt malachite carving in his childhood parlor had l
 ### 6. A boxing loss — February 10, 1877
 
 The Harvard diary entry for February 10 contains a complete account of the occasion in four words: “Beaten by Dick Grimble, boxing.”  
-*Source: c09, diary entry, February 10, 1877.*
+*Source: c02, diary entry, February 10, 1877.*
 
 ### 7. First deer and a minimal camp — July 5–7, 1877
 
 At Potter’s Pond on July 5, Roosevelt recorded shooting his first deer, “a buck,” as well as black ducks and ruffed grouse. On leaving the woods two days later, he entered the week’s bag and noted that the party had had no tent; its food had been bread and tea.  
-*Source: c09, diary entries, July 5 and July 7, 1877.*
+*Source: c02, diary entries, July 5 and July 7, 1877.*
 
 ### 8. A small boat in a northeaster — August 25, 1877
 
 Returning from Whitestone in his little boat, Roosevelt was caught in a heavy northeaster and reached home at one o’clock in the morning.  
-*Source: c09, diary entry, August 25, 1877.*
+*Source: c02, diary entry, August 25, 1877.*
 
 ### 9. His father’s burial — February 12, 1878
 
 After his father’s death, Roosevelt entered that he had “just been buried.” The entry records the suspense of the journey home, the sight of his father’s dead face, and the sound of the first earth falling on the coffin.  
-*Source: c09, diary entry, February 12, 1878.*
+*Source: c02, diary entry, February 12, 1878.*
 
 ### 10. News of Harry Minot — September 4, 1878
 
 George Minot told Roosevelt that Harry Minot had lost his mind and was in an asylum. Roosevelt described Minot as a sweet, gentle, bright, and true friend, and wrote of sorrow for Minot’s family.  
-*Source: c09, diary entry, September 4, 1878.*
+*Source: c02, diary entry, September 4, 1878.*
 
 ### 11. Winter rowing through shore ice — December 30, 1878
 
 Roosevelt and Jack Elliott took a rowboat out in snow and wind, spent half an hour breaking through shore ice, launched through heavy rollers, and were soaked through by freezing water. He called the rowing to Rocky Point “the devils own work.”  
-*Source: c09, diary entry, December 30, 1878.*
+*Source: c02, diary entry, December 30, 1878.*
 
 ### 12. The overturned sleigh — February 3, 1880
 
 In heavy snow, Roosevelt drove a sleigh to Chestnut Hill. On the way home, the sleigh overturned in a deep drift and dragged him about three hundred yards while he held the reins before he stopped the horse.  
-*Source: c09, diary entry, February 3, 1880.*
+*Source: c02, diary entry, February 3, 1880.*
 
 ### 13. Marriage to Alice Hathaway Lee — October 27, 1880
 
 At noon on his twenty-second birthday, Roosevelt married Alice Hathaway Lee. The diary calls her “an ideally beautiful bride” and records the couple’s overnight journey to Springfield.  
-*Source: c09, diary entry, October 27, 1880.*
+*Source: c02, diary entry, October 27, 1880.*
 
 ## Legislature, police, and administration
 
@@ -118,19 +118,19 @@ After the Guásimas fight, Roosevelt learned that food lay on the beach at Sibon
 ### 22. Bucky O’Neill’s death — San Juan fighting, July 1, 1898
 
 Before the charge, Bucky O’Neill walked before his men smoking, despite their requests that he take cover. After a sergeant warned that a Spanish bullet would hit him, O’Neill answered that no Spanish bullet had been made that could kill him. A bullet then struck his mouth and passed out the back of his head.  
-*Source: c05, *The Rough Riders*, San Juan account.*
+*Source: c03, *The Rough Riders*, San Juan account.*
 
 ### 23. Five men beyond the wire — San Juan fighting, July 1, 1898
 
 After calling for a charge on the next line of trenches, Roosevelt crossed a wire fence and ran forward. About a hundred yards on, he found that only five men had come with him. With bullets striking the grass around them and two men wounded, he told the remaining three to stay and fire while he returned for the brigade. On reaching the crest he angrily reproached the troopers for failing to follow; they told him they had neither heard nor seen him go.  
-*Source: c05, *The Rough Riders*, San Juan account.*
+*Source: c03, *The Rough Riders*, San Juan account.*
 
 ### 24. Refugee bundles and infection — Santiago, July 1898
 
 During the siege, refugees passed through the American lines. Roosevelt’s men gave them food from their own limited stores until he forbade it and directed the refugees to headquarters because his regiment’s supplies were insufficient. After the surrender, the men carried bundles and children for returning refugees. When disease appeared among them, he stopped the handling of their bundles; a trooper called Happy Jack protested that the Almighty would not let a man catch disease while he was doing a good action.  
-*Source: c05, *The Rough Riders*, Santiago account.*
+*Source: c03, *The Rough Riders*, Santiago account.*
 
 ### 25. Liquor collected on the return voyage — August 1898
 
 On the voyage home, the ship’s captain reported drunken, insubordinate stokers and engineers and attributed the liquor to Roosevelt’s men. Roosevelt announced that surrendered liquor would be returned ashore and that liquor not surrendered would be thrown overboard. About seventy flasks and bottles were handed over; he found and threw overboard about twenty more. He sent a detail to watch the stokers and engineers under the chief engineer, after which the drunkenness stopped.  
-*Source: c05, *The Rough Riders*, return-voyage account.*
+*Source: c03, *The Rough Riders*, return-voyage account.*

@@ -1,4 +1,4 @@
-# C12 allocation before drafting
+# C09 allocation before drafting
 
 One full English volume acquired. The signed preliminary matter and selected passages from eight chapters supply the material below. Chapters III and V–VIII are mapped only. No OCR. Count English body words by whitespace tokens containing letters, including inline source IDs, excluding headings, metadata and source indexes. The cited page spans follow the Gutenberg page anchors of the 1908 edition.
 
